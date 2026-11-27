@@ -38,7 +38,7 @@ export const PROFILE_META = {
   name: 'Satria Tornado',
   email: 'stornado345@gmail.com',
   portraitPath: asset('assets/aistudio/Gemini_Generated_Image_75n2m475n2m475n2_1_0acef91e.png'),
-  cvPdfPath: asset('assets/aistudio/CV_Satria_Tornado_AndroidDeveloper_7663d678.pdf'),
+  cvPdfPath: asset('assets/aistudio/CV_Satria_Tornado_Portfolio.pdf'),
   certificatesPdfPath: asset('assets/aistudio/Experience___Licenses__certifications._23650280.pdf'),
   educationSchool: 'SMA Muhammadiyah 3 Palembang',
   socials: {
