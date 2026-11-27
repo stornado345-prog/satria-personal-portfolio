@@ -1,0 +1,6 @@
+{
+  "name": "Satria Tornado — Android, Web & 3D Portfolio",
+  "description": "Personal developer and creative technology portfolio of Satria Tornado: Android Development with Kotlin & Jetpack Compose, Web Development, and 3D/AR/VR Design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
