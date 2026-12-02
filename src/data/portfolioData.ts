@@ -158,6 +158,15 @@ export const PROJECTS_META: ProjectMeta[] = [
     coverImage: asset('assets/aistudio/gudangku_1600x900_300-500kb.jpg_3d0a91e4_33e679bb.jpg'),
   },
   {
+    id: 'aam-interior-landing',
+    title: 'A.A.M Interior — Landing Page',
+    categoryId: 'web',
+    techStack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
+    repoUrl: 'https://github.com/stornado345-prog/aam-interior-palembang',
+    liveDemoUrl: 'https://stornado345-prog.github.io/aam-interior-palembang/',
+    coverImage: asset('assets/aistudio/aam-interior-palembang-preview.png'),
+  },
+  {
     id: 'movexa-landing',
     title: 'MOVEXA — Smart Cinema Self-Service',
     categoryId: 'web',

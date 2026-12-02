@@ -416,6 +416,25 @@ export const id: TranslationSchema = {
           { label: 'Akses', value: 'Demo Langsung' },
         ],
       },
+      'aam-interior-landing': {
+        categoryLabel: 'Aplikasi Web',
+        summary:
+          'Landing page responsif A.A.M Interior Palembang untuk menampilkan layanan kitchen set custom dan desain interior.',
+        description:
+          'Situs bisnis yang memperkenalkan layanan A.A.M Interior, portofolio proyek, proses pengerjaan, serta opsi kontak termasuk konsultasi langsung via WhatsApp.',
+        features: [
+          'Hero untuk layanan kitchen set custom dan desain interior di Palembang',
+          'Bagian profil, layanan, portofolio, proses pengerjaan, dan kontak',
+          'Tombol konsultasi langsung melalui WhatsApp',
+        ],
+        architectureNote: 'Dibangun dengan React, TypeScript, Vite, dan Tailwind CSS; dipublikasikan melalui GitHub Pages.',
+        screenshotNote: 'Website aktif dan repositori sumber telah diverifikasi.',
+        highlights: [
+          { label: 'Teknologi', value: 'React + TS' },
+          { label: 'Fokus', value: 'Desain Interior' },
+          { label: 'Akses', value: 'Demo Langsung' },
+        ],
+      },
       'movexa-landing': {
         categoryLabel: 'Aplikasi Web',
         summary:

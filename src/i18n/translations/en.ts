@@ -681,6 +681,25 @@ export const en: TranslationSchema = {
           { label: 'Access', value: 'Live Demo' },
         ],
       },
+      'aam-interior-landing': {
+        categoryLabel: 'Web Applications',
+        summary:
+          'Responsive landing page for A.A.M Interior Palembang, showcasing custom kitchen sets and interior design services.',
+        description:
+          'A business website that presents A.A.M Interior’s services, project portfolio, work process, and contact options, including direct WhatsApp consultation.',
+        features: [
+          'Hero presentation for custom kitchen sets and interior design in Palembang',
+          'Sections for company profile, services, portfolio, work process, and contact',
+          'Direct WhatsApp consultation call to action',
+        ],
+        architectureNote: 'Built with React, TypeScript, Vite, and Tailwind CSS; deployed on GitHub Pages.',
+        screenshotNote: 'Live website and source repository verified.',
+        highlights: [
+          { label: 'Stack', value: 'React + TS' },
+          { label: 'Focus', value: 'Interior Design' },
+          { label: 'Access', value: 'Live Demo' },
+        ],
+      },
       'movexa-landing': {
         categoryLabel: 'Web Applications',
         summary:
