@@ -164,7 +164,7 @@ export const PROJECTS_META: ProjectMeta[] = [
     techStack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
     repoUrl: 'https://github.com/stornado345-prog/aam-interior-palembang',
     liveDemoUrl: 'https://stornado345-prog.github.io/aam-interior-palembang/',
-    coverImage: asset('assets/aistudio/aam_interior_banner_1600x900_black.jpg'),
+    coverImage: asset('assets/aistudio/aam-interior-cover-upku07.jpg'),
   },
   {
     id: 'movexa-landing',
