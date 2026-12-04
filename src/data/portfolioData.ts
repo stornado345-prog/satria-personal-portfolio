@@ -167,6 +167,15 @@ export const PROJECTS_META: ProjectMeta[] = [
     coverImage: asset('assets/aistudio/aam-interior-cover-upku07.jpg'),
   },
   {
+    id: 'melody-baby-shop',
+    title: 'Melody Baby Shop — Baby Product Catalog',
+    categoryId: 'web',
+    techStack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Motion'],
+    repoUrl: 'https://github.com/stornado345-prog/web_Melody_Baby_Shope',
+    liveDemoUrl: 'https://stornado345-prog.github.io/web_Melody_Baby_Shope/',
+    coverImage: asset('assets/projects/melody-baby-shop-cover.jpg'),
+  },
+  {
     id: 'movexa-landing',
     title: 'MOVEXA — Smart Cinema Self-Service',
     categoryId: 'web',

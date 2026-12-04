@@ -700,6 +700,27 @@ export const en: TranslationSchema = {
           { label: 'Access', value: 'Live Demo' },
         ],
       },
+      'melody-baby-shop': {
+        categoryLabel: 'Web Applications',
+        summary:
+          'Responsive product catalog for Melody Baby Shop in Palembang, with product categories and WhatsApp inquiries.',
+        description:
+          'A baby-shop website concept featuring product categories, searchable and sortable listings, product details, and direct WhatsApp inquiries. It also presents store details, opening hours, location, and Instagram. Catalog items, prices, and stock can be aligned with the shop’s official information.',
+        features: [
+          'Product search, category filters, and sorting options',
+          'Product details in a modal window',
+          'WhatsApp button for product inquiries',
+          'Store information, opening hours, map, and Instagram',
+          'Responsive layouts for mobile and desktop',
+        ],
+        architectureNote: 'React and TypeScript with Vite, Tailwind CSS, and Motion; deployed as a static GitHub Pages site.',
+        screenshotNote: 'Live demo and source repository are available. Catalog details can be updated with the shop’s official products.',
+        highlights: [
+          { label: 'Stack', value: 'React + TS' },
+          { label: 'Focus', value: 'Retail Catalog' },
+          { label: 'Access', value: 'Live Demo' },
+        ],
+      },
       'movexa-landing': {
         categoryLabel: 'Web Applications',
         summary:

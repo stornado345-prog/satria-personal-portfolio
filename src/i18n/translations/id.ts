@@ -435,6 +435,27 @@ export const id: TranslationSchema = {
           { label: 'Akses', value: 'Demo Langsung' },
         ],
       },
+      'melody-baby-shop': {
+        categoryLabel: 'Aplikasi Web',
+        summary:
+          'Katalog web responsif untuk Melody Baby Shop Palembang, dengan kategori produk dan jalur pertanyaan melalui WhatsApp.',
+        description:
+          'Konsep situs toko perlengkapan bayi yang menampilkan kategori dan katalog produk, pencarian, pengurutan, detail produk, serta kontak langsung melalui WhatsApp. Situs juga memuat informasi alamat, jam operasional, peta lokasi, dan Instagram. Data produk, harga, serta stok dapat disesuaikan dengan informasi resmi toko.',
+        features: [
+          'Pencarian, filter kategori, dan pengurutan produk',
+          'Detail produk dalam jendela pop-up',
+          'Tombol WhatsApp untuk menanyakan produk',
+          'Informasi toko, jam operasional, peta lokasi, dan Instagram',
+          'Tata letak responsif untuk ponsel dan desktop',
+        ],
+        architectureNote: 'React dan TypeScript dengan Vite, Tailwind CSS, serta Motion; dipublikasikan sebagai situs statis di GitHub Pages.',
+        screenshotNote: 'Demo langsung dan repositori sumber tersedia. Data katalog dapat disesuaikan dengan produk resmi toko.',
+        highlights: [
+          { label: 'Teknologi', value: 'React + TS' },
+          { label: 'Fokus', value: 'Katalog Retail' },
+          { label: 'Akses', value: 'Demo Langsung' },
+        ],
+      },
       'movexa-landing': {
         categoryLabel: 'Aplikasi Web',
         summary:
